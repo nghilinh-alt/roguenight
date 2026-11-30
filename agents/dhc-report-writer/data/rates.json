@@ -1,13 +1,13 @@
 {
   "source": "open.er-api.com",
   "base_currency": "AUD",
-  "fetched_at": "2026-11-23T11:45:48Z",
+  "fetched_at": "2026-11-30T12:54:42Z",
   "_note": "Rates are 1 X = N AUD. Conversion: amount * rates_to_aud[from] = aud_amount. Refreshed weekly by .github/workflows/refresh-rates.yml. To run manually: python3 agents/dhc-report-writer/scripts/refresh_rates.py",
   "rates_to_aud": {
-    "USD": 1.507,
-    "GBP": 1.9727,
-    "EUR": 1.6529,
-    "CAD": 1.0508,
-    "NZD": 0.8253
+    "USD": 1.5046,
+    "GBP": 1.9708,
+    "EUR": 1.6456,
+    "CAD": 1.0557,
+    "NZD": 0.822
   }
 }
